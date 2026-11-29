@@ -171,4 +171,4 @@ print(f"Predicted price: ${price:,.0f}")
 
 ---
 
-**Author:** YOUR NAME · [LinkedIn](https://www.linkedin.com/in/YOUR_PROFILE) · Built during the Machine Learning Virtual Internship at **SkillMe**
+**Author:** Naila Jafarzade · [LinkedIn]([https://www.linkedin.com/in/YOUR_PROFILE](https://www.linkedin.com/in/naila-jafarzade-589a5338b/)) · Built during the Machine Learning Virtual Internship at **SkillMe**
