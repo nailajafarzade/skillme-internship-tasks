@@ -2,15 +2,15 @@
 
 > Machine Learning Virtual Internship · **SkillMe** · Week 3 of the *PriceWise: House Price Prediction App* project
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](PASTE_YOUR_COLAB_LINK_HERE)
-[![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](PASTE_YOUR_KAGGLE_NOTEBOOK_LINK_HERE)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](PASTE_YOUR_STREAMLIT_APP_LINK_HERE_IF_DEPLOYED)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/18a_TBBpRm05EVO-6jRbPNdyTXBmvFC-Y?usp=sharing)
+[![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/nailajafarzade/week3-pricewise-streamlit-app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://pricewise-predict.streamlit.app/)
+
+🌐 **Live app: https://pricewise-predict.streamlit.app/**
 
 In Week 2 I trained and saved the best model for California house prices. This week I turned it into an **interactive web app**: the user sets house features with sliders and instantly sees an estimated price, where it falls among all California house prices, and a warning when the input does not make sense.
 
-![App demo](images/app_demo.gif)
-
-> Add your screen recording or a screenshot here (`images/app_demo.gif` or `images/app_screenshot.png`).
+![PriceWise app](images/app_single.png)
 
 ---
 
@@ -36,8 +36,8 @@ In Week 2 I trained and saved the best model for California house prices. This w
 ## 🚀 Run it
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO/pricewise-week3
+git clone https://github.com/nailajafarzade/skillme-internship-tasks.git
+cd skillme-internship-tasks/pricewise-week3-github/pricewise-week3
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -150,4 +150,4 @@ pricewise-week3/
 
 ---
 
-**Author:** YOUR NAME · [LinkedIn](https://www.linkedin.com/in/YOUR_PROFILE) · Built during the Machine Learning Virtual Internship at **SkillMe**
+**Author:** Naila Jafarzade · [LinkedIn](https://www.linkedin.com/in/naila-jafarzade-589a5338b/) · Built during the Machine Learning Virtual Internship at **SkillMe**
