@@ -1,0 +1,10 @@
+{
+  "model": "HistGradientBoostingRegressor",
+  "test_mae_usd": 30028.1185770017,
+  "test_r2": 0.8410859279891603,
+  "scenarios_tested": 8,
+  "scenarios_skipped_by_validation": 1,
+  "automated_tests_passed": 9,
+  "automated_tests_total": 9,
+  "app_vs_notebook_max_difference_usd": 0.0
+}
