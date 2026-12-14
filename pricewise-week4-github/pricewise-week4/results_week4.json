@@ -1,0 +1,21 @@
+{
+  "model": "HistGradientBoostingRegressor",
+  "test_mae_usd": 30028.1185770017,
+  "test_r2": 0.8410859279891603,
+  "map_houses": 2000,
+  "what_if_points_per_curve": 30,
+  "what_if_one_call_ms": 22.35,
+  "what_if_30_calls_ms": 362.15,
+  "top_importance": {
+    "Latitude": 34836.0,
+    "Longitude": 34602.0,
+    "MedInc": 29347.0
+  },
+  "top_swings_typical_house": {
+    "MedInc": 252088.0,
+    "Latitude": 252065.0,
+    "AveOccup": 161825.0
+  },
+  "automated_tests_passed": 21,
+  "automated_tests_total": 21
+}
