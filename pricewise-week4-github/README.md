@@ -9,8 +9,6 @@
 🌐 **Live app:** [https://pricewise-housing.streamlit.app/](https://pricewise-housing.streamlit.app/)
 🎥 **Demo video (under 90 s):** [Watch walkthrough on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7538349193338322946/)
 
-![PriceWise app](images/app_estimate.png)
-
 ---
 
 ## 📌 Summary
@@ -37,27 +35,15 @@ PriceWise predicts the median house value of a California neighbourhood from 8 i
 - **Validation:** impossible input (more bedrooms than rooms, coordinates outside California) shows an error and no estimate; unusual input shows a warning
 - **Clean error handling:** a missing model file shows a clear message instead of a crash
 
-## 📸 Screenshots
-
-| What-if explorer | Map | What drives price? |
-|---|---|---|
-| ![What-if](images/app_whatif.png) | ![Map](images/app_map.png) | ![Drivers](images/app_drivers.png) |
-
 ---
 
 ## 🔀 How the what-if explorer works
 
 `what_if_curve()` in `pricewise_core.py` takes the current inputs, varies **one** feature across **30 values between its training minimum and maximum**, and returns the predicted price for each value. All 30 rows are built as **one DataFrame** and predicted with **one** `model.predict` call, which is about **16x** faster than 30 separate calls (identical results, checked in the notebook). Combinations that are impossible (more bedrooms than rooms) are left out of the line.
 
-![What-if for median income](images/04_what_if_median_income.png)
-
 **Why are the lines step-shaped?** The model is made of decision trees. A tree gives a fixed price to each group of houses, so the price jumps at certain values and stays flat in between, unlike a straight line from a linear model. Trees also cannot predict beyond the prices they saw in training, so lines flatten at the extremes.
 
-![Tree model vs linear model](images/06_step_shape_vs_linear.png)
-
 ## 🔍 What drives the price?
-
-![Feature importance](images/07_feature_importance.png)
 
 - The most important features are **`MedInc` (Median Income)**, **`Longitude`**, and **`Latitude`** (permutation importance on unseen data).
 - **Location** (latitude, longitude, distance to big cities) together accounts for about **63%** of the importance.
@@ -67,8 +53,6 @@ PriceWise predicts the median house value of a California neighbourhood from 8 i
 ## 🗺️ Map
 
 2,000 randomly chosen districts are drawn with `st.map`, coloured by price (🔵 under $150K · 🟢 $150K to $300K · 🟠 $300K to $450K · 🔴 over $450K) and rendered in a few milliseconds. The large purple dot is the location from the sidebar.
-
-![Map sample](images/09_map_sample.png)
 
 ---
 
